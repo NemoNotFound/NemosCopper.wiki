@@ -2,7 +2,7 @@
 <br><br>
 
 # Description
-Nemo's Copper adds more blocks and items out of copper!
+**Nemo's Mossy Blocks** adds more mossy blocks, introduces new moss types, and lets you shear mossy blocks!
 <br>
 <br>
 
