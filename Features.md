@@ -9,6 +9,8 @@ Nemo's Copper adds new blocks, entities & items. Here is a list of everything ad
 - Copper Detector Rail
 - Copper Activator Rail
 
+---
+
 # Items
 - Copper Shovel
 - Copper Pickaxe
@@ -20,6 +22,8 @@ Nemo's Copper adds new blocks, entities & items. Here is a list of everything ad
 - Copper Leggings
 - Copper Boots
 - Copper Nugget
+
+---
 
 # Entities
 - Copper Minecart
