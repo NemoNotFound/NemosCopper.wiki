@@ -1,4 +1,4 @@
-![Nemo's Copper](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/png/nemos-copper.png?raw=true)
+![Nemo's Copper](https://github.com/NemoNotFound/NemoNotFound/blob/master/resources/minecraft_projects/titles/png/nemos_copper.png?raw=true)
 <br><br>
 
 # Description
@@ -9,8 +9,8 @@ Nemo's Copper adds more blocks and items out of copper!
 # Downloads
 - [CurseForge](https://curseforge.com/minecraft/mc-mods/nemos-copper)
 - [Modrinth](https://modrinth.com/mod/nemos-copper)
-<br>
-<br>
+  <br>
+  <br>
 
 # Requirements
 ## Fabric
