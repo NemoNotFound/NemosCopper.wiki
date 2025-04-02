@@ -22,6 +22,17 @@ Nemo's Copper adds new blocks, entities & items. Here is a list of everything ad
 - Copper Leggings
 - Copper Boots
 - Copper Nugget
+- Copper Bucket
+- Copper Water Bucket
+- Copper Cod Bucket
+- Copper Salmon Bucket
+- Copper Tropical Fish Bucket
+- Copper Pufferfish Bucket
+- Copper Axolotl Bucket
+- Copper Tadpole Bucket
+- Copper Lava Bucket
+- Copper Powder Snow Bucket
+- Copper Milk Bucket
 
 ---
 
